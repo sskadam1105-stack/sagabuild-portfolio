@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartDesk ERP Case Study | SagaBuild</title>
+<meta name="description" content="SmartDesk ERP — a hybrid web and desktop system built by SagaBuild to manage print orders, queues, pricing, inventory and reporting for a real printing business client.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-bg" aria-hidden="true"></div>
+
+<!-- ===================== NAVBAR ===================== -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo"><img src="assets/logo-mark.png" alt="SagaBuild logo" class="logo-mark">SagaBuild</a>
+    <nav class="nav-links">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="index.html#technologies">Technologies</a>
+      <a href="index.html#developer">Developer</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a href="index.html#contact" class="btn btn-primary btn-sm">Start a Project</a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html#home">Home</a>
+  <a href="index.html#about">About</a>
+  <a href="index.html#services">Services</a>
+  <a href="projects.html">Projects</a>
+  <a href="index.html#technologies">Technologies</a>
+  <a href="index.html#developer">Developer</a>
+  <a href="index.html#contact">Contact</a>
+</div>
+
+<main>
+
+<!-- ===================== HEADER ===================== -->
+<section class="subpage-header">
+  <div class="container">
+    <div class="breadcrumb reveal">
+      <a href="index.html">Home</a><span class="sep">/</span><a href="projects.html">Projects</a><span class="sep">/</span><span>SmartDesk ERP</span>
+    </div>
+    <span class="fp-badge reveal" style="margin-bottom:20px;display:inline-block;">Real Client Project</span>
+    <h1 class="reveal" style="font-size:clamp(2.4rem,4.4vw,3.6rem);">SmartDesk ERP</h1>
+    <div class="hero-sub reveal">// Cloud-Based Printing, Billing &amp; Inventory Management System</div>
+    <p class="lede reveal" style="margin-top:18px;max-width:720px;">SmartDesk ERP is a hybrid business management and printing automation system developed for Xerox, printing and stationery businesses. It combines a web-based ERP with a Windows desktop printing component.</p>
+
+    <div class="cs-toc reveal" style="margin-top:36px;">
+      <a href="#overview">01 Overview</a>
+      <a href="#problem">02 Problem</a>
+      <a href="#solution">03 Solution</a>
+      <a href="#architecture">04 Architecture</a>
+      <a href="#features">05 Features</a>
+      <a href="#stack">06 Stack</a>
+      <a href="#screenshots">07 Screenshots</a>
+      <a href="#highlights">08 Highlights</a>
+      <a href="#status">09 Status</a>
+      <a href="#future">10 Future</a>
+    </div>
+  </div>
+</section>
+
+<!-- 01 OVERVIEW -->
+<section class="cs-block" id="overview">
+  <div class="container">
+    <div class="cs-block-head"><span class="cs-block-num">01</span><h2>Overview</h2></div>
+    <div class="cs-two-col reveal">
+      <p class="lede">SmartDesk ERP centralizes the day-to-day operations of a printing and stationery business — order intake, pricing, print queues, inventory and reporting — into a single platform. It was built as a real client project for a Xerox and printing business.</p>
+      <div class="fp-badges" style="margin-top:0;">
+        <span>Python</span><span>Django</span><span>Django REST Framework</span><span>JavaScript</span><span>Bootstrap</span><span>SQLite</span><span>OpenPyXL</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 BUSINESS PROBLEM -->
+<section class="cs-block" id="problem">
+  <div class="container">
+    <div class="cs-block-head"><span class="cs-block-num">02</span><h2>Business Problem</h2></div>
+    <p class="lede reveal">Traditional printing shops may rely heavily on manual handling of print files, pricing, order tracking, queues and inventory.</p>
+  </div>
+</section>
+
+<!-- 03 SOLUTION -->
+<section class="cs-block" id="solution">
+  <div class="container">
+    <div class="cs-block-head"><span class="cs-block-num">03</span><h2>Solution</h2></div>
+    <p class="lede reveal">SmartDesk ERP centralizes these operations into one business management platform while using a Windows desktop component to bridge the web system with the physical printer.</p>
+  </div>
+</section>
+
+<!-- 04 ARCHITECTURE -->
+<section class="cs-block" id="architecture">
+  <div class="container">
+    <div class="cs-block-head"><span class="cs-block-num">04</span><h2>System Architecture</h2></div>
+    <div class="cs-two-col reveal">
+      <p>The system follows a hybrid flow: a customer or shop user places an order through the web application, which manages pricing and inventory before the job enters a print queue. A Windows desktop application then bridges that queue to the physical printer.</p>
+      <div class="cs-pipeline-vertical">
+        <div class="cs-pipe-step"><div class="step-icon">01</div><div><div class="step-label">Customer / Shop User</div><div class="step-desc">Places or manages a print order</div></div></div>
+        <div class="cs-pipe-connector"></div>
+        <div class="cs-pipe-step"><div class="step-icon">02</div><div><div class="step-label">SmartDesk Web Application</div><div class="step-desc">Order entry point</div></div></div>
+        <div class="cs-pipe-connector"></div>
+        <div class="cs-pipe-step"><div class="step-icon">03</div><div><div class="step-label">Orders / Pricing / Inventory</div><div class="step-desc">Core ERP logic</div></div></div>
+        <div class="cs-pipe-connector"></div>
+        <div class="cs-pipe-step"><div class="step-icon">04</div><div><div class="step-label">Print Queue</div><div class="step-desc">Organizes pending jobs</div></div></div>
+        <div class="cs-pipe-connector"></div>
+        <div class="cs-pipe-step"><div class="step-icon">05</div><div><div class="step-label">Windows Desktop Application</div><div class="step-desc">Bridges web system to hardware</div></div></div>
+        <div class="cs-pipe-connector"></div>
+        <div class="cs-pipe-step"><div class="step-icon">06</div><div><div class="step-label">Physical Printer</div><div class="step-desc">Job output</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 KEY FEATURES -->
+<section class="cs-block" id="features">
+  <div class="container">
+    <div class="cs-block-head"><span class="cs-block-num">05</span><h2>Key Features</h2></div>
+    <ul class="cs-feature-list reveal">
+      <li>Print Order Management</li>
+      <li>PDF File Upload</li>
+      <li>Print Queue</li>
+      <li>B&amp;W / Color Printing</li>
+      <li>A4 / A3 Paper Sizes</li>
+      <li>Single / Double Side</li>
+      <li>Configurable Print Pricing</li>
+      <li>Order Tracking</li>
+      <li>Dashboard</li>
+      <li>Inventory Management</li>
+      <li>Purchase Management</li>
+      <li>Stock Monitoring</li>
+      <li>Monthly Inventory Reports</li>
+      <li>Excel Export</li>
+      <li>Windows Printer Integration</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 06 TECH STACK -->
+<section class="cs-block" id="stack">
+  <div class="container">
+    <div class="cs-block-head"><span class="cs-block-num">06</span><h2>Technology Stack</h2></div>
+    <div class="tech-grid reveal">
+      <div class="tech-group">
+        <h4>Backend</h4>
+        <div class="tech-pills"><span>Python</span><span>Django</span><span>Django REST Framework</span></div>
+      </div>
+      <div class="tech-group">
+        <h4>Frontend</h4>
+        <div class="tech-pills"><span>JavaScript</span><span>Bootstrap</span></div>
+      </div>
+      <div class="tech-group">
+        <h4>Data &amp; Automation</h4>
+        <div class="tech-pills"><span>SQLite</span><span>OpenPyXL</span><span>Windows Printer Integration</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 SCREENSHOTS -->
+<!-- ===================== 07 SCREENSHOTS ===================== -->
+<!-- ===================== 07 SCREENSHOTS ===================== -->
+<section class="cs-block smartdesk-screenshots" id="screenshots">
+  <div class="container">
+
+    <div class="cs-block-head">
+      <span class="cs-block-num">07</span>
+      <h2>Screenshots</h2>
+    </div>
+
+    <p class="lede reveal screenshot-intro">
+      Explore the SmartDesk ERP interface and business management modules.
+    </p>
+
+    <!-- Horizontal Screenshot Showcase -->
+    <div class="screenshot-slider-wrapper reveal">
+
+      <div class="screenshot-slider" id="screenshotSlider">
+
+        <!-- 01 -->
+        <article class="screenshot-card">
+          <div class="screenshot-image">
+            <img
+              src="assets/smartdesk/home.png"
+              alt="SmartDesk ERP home page"
+              loading="lazy">
+            <div class="screenshot-number">01</div>
+          </div>
+
+          <div class="screenshot-info">
+            <span class="screenshot-category">Overview</span>
+            <h3>SmartDesk ERP</h3>
+            <p>Modern print and inventory ERP platform.</p>
+          </div>
+        </article>
+
+        <!-- 02 -->
+        <article class="screenshot-card">
+          <div class="screenshot-image">
+            <img
+              src="assets/smartdesk/login.png"
+              alt="SmartDesk ERP login page"
+              loading="lazy">
+            <div class="screenshot-number">02</div>
+          </div>
+
+          <div class="screenshot-info">
+            <span class="screenshot-category">Authentication</span>
+            <h3>Login</h3>
+            <p>Secure account login interface.</p>
+          </div>
+        </article>
+
+        <!-- 03 -->
+        <article class="screenshot-card">
+          <div class="screenshot-image">
+            <img
+              src="assets/smartdesk/register.png"
+              alt="SmartDesk ERP shop registration"
+              loading="lazy">
+            <div class="screenshot-number">03</div>
+          </div>
+
+          <div class="screenshot-info">
+            <span class="screenshot-category">Account Setup</span>
+            <h3>Shop Registration</h3>
+            <p>Registration interface for setting up a shop account.</p>
+          </div>
+        </article>
+
+        <!-- 04 -->
+        <article class="screenshot-card">
+          <div class="screenshot-image">
+            <img
+              src="assets/smartdesk/dashboard.png"
+              alt="SmartDesk ERP dashboard"
+              loading="lazy">
+            <div class="screenshot-number">04</div>
+          </div>
+
+          <div class="screenshot-info">
+            <span class="screenshot-category">Dashboard</span>
+            <h3>Dashboard</h3>
+            <p>Centralized control center for SmartDesk ERP operations.</p>
+          </div>
+        </article>
+
+        <!-- 05 -->
+        <article class="screenshot-card">
+          <div class="screenshot-image">
+            <img
+              src="assets/smartdesk/print-orders.png"
+              alt="SmartDesk ERP print orders"
+              loading="lazy">
+            <div class="screenshot-number">05</div>
+          </div>
+
+          <div class="screenshot-info">
+            <span class="screenshot-category">Printing</span>
+            <h3>Print Orders</h3>
+            <p>Manage and monitor printing orders.</p>
+          </div>
+        </article>
+
+        <!-- 06 -->
+        <article class="screenshot-card">
+          <div class="screenshot-image">
+            <img
+              src="assets/smartdesk/inventory.png"
+              alt="SmartDesk ERP inventory management"
+              loading="lazy">
+            <div class="screenshot-number">06</div>
+          </div>
+
+          <div class="screenshot-info">
+            <span class="screenshot-category">Inventory</span>
+            <h3>Inventory</h3>
+            <p>Track materials, stock levels and inventory information.</p>
+          </div>
+        </article>
+
+        <!-- 07 -->
+        <article class="screenshot-card">
+          <div class="screenshot-image">
+            <img
+              src="assets/smartdesk/daily-sales.png"
+              alt="SmartDesk ERP daily sales"
+              loading="lazy">
+            <div class="screenshot-number">07</div>
+          </div>
+
+          <div class="screenshot-info">
+            <span class="screenshot-category">Sales</span>
+            <h3>Daily Sales</h3>
+            <p>Monitor daily sales records and business activity.</p>
+          </div>
+        </article>
+
+        <!-- 08 -->
+        <article class="screenshot-card">
+          <div class="screenshot-image">
+            <img
+              src="assets/smartdesk/purchase-history.png"
+              alt="SmartDesk ERP purchase history"
+              loading="lazy">
+            <div class="screenshot-number">08</div>
+          </div>
+
+          <div class="screenshot-info">
+            <span class="screenshot-category">Purchasing</span>
+            <h3>Purchase History</h3>
+            <p>View and manage previous stock purchases.</p>
+          </div>
+        </article>
+
+        <!-- 09 -->
+        <article class="screenshot-card">
+          <div class="screenshot-image">
+            <img
+              src="assets/smartdesk/purchase-add.png"
+              alt="SmartDesk ERP add stock purchase"
+              loading="lazy">
+            <div class="screenshot-number">09</div>
+          </div>
+
+          <div class="screenshot-info">
+            <span class="screenshot-category">Purchasing</span>
+            <h3>Add Stock Purchase</h3>
+            <p>Record new stock and purchase information.</p>
+          </div>
+        </article>
+
+        <!-- 10 -->
+        <article class="screenshot-card">
+          <div class="screenshot-image">
+            <img
+              src="assets/smartdesk/add-material.png"
+              alt="SmartDesk ERP add material"
+              loading="lazy">
+            <div class="screenshot-number">10</div>
+          </div>
+
+          <div class="screenshot-info">
+            <span class="screenshot-category">Inventory</span>
+            <h3>Add Material</h3>
+            <p>Add and manage inventory materials.</p>
+          </div>
+        </article>
+
+        <!-- 11 -->
+        <article class="screenshot-card">
+          <div class="screenshot-image">
+            <img
+              src="assets/smartdesk/stock-movement.png"
+              alt="SmartDesk ERP stock movement history"
+              loading="lazy">
+            <div class="screenshot-number">11</div>
+          </div>
+
+          <div class="screenshot-info">
+            <span class="screenshot-category">Stock</span>
+            <h3>Stock Movement</h3>
+            <p>Track inventory movement and stock history.</p>
+          </div>
+        </article>
+
+        <!-- 12 -->
+        <article class="screenshot-card">
+          <div class="screenshot-image">
+            <img
+              src="assets/smartdesk/low-stock.png"
+              alt="SmartDesk ERP low stock materials"
+              loading="lazy">
+            <div class="screenshot-number">12</div>
+          </div>
+
+          <div class="screenshot-info">
+            <span class="screenshot-category">Inventory Alert</span>
+            <h3>Low Stock</h3>
+            <p>Identify materials that require stock replenishment.</p>
+          </div>
+        </article>
+
+        <!-- 13 -->
+        <article class="screenshot-card">
+          <div class="screenshot-image">
+            <img
+              src="assets/smartdesk/monthly-report.png"
+              alt="SmartDesk ERP monthly inventory report"
+              loading="lazy">
+            <div class="screenshot-number">13</div>
+          </div>
+
+          <div class="screenshot-info">
+            <span class="screenshot-category">Reports</span>
+            <h3>Monthly Inventory Report</h3>
+            <p>Review monthly inventory and operational information.</p>
+          </div>
+        </article>
+
+        <!-- 14 -->
+        <article class="screenshot-card">
+          <div class="screenshot-image">
+            <img
+              src="assets/smartdesk/shop-settings.png"
+              alt="SmartDesk ERP shop settings"
+              loading="lazy">
+            <div class="screenshot-number">14</div>
+          </div>
+
+          <div class="screenshot-info">
+            <span class="screenshot-category">Configuration</span>
+            <h3>Shop Settings</h3>
+            <p>Manage shop information and configuration.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Slider Controls -->
+      <div class="screenshot-controls">
+
+        <button
+          type="button"
+          class="screenshot-arrow"
+          id="screenshotPrev"
+          aria-label="Previous screenshots">
+          ←
+        </button>
+
+        <div class="screenshot-progress">
+          <span id="screenshotProgressBar"></span>
+        </div>
+
+        <button
+          type="button"
+          class="screenshot-arrow"
+          id="screenshotNext"
+          aria-label="Next screenshots">
+          →
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- 08 DEVELOPMENT HIGHLIGHTS -->
+<section class="cs-block" id="highlights">
+  <div class="container">
+    <div class="cs-block-head"><span class="cs-block-num">08</span><h2>Development Highlights</h2></div>
+    <ul class="cs-feature-list reveal">
+      <li>Hybrid architecture connecting a Django web application to a Windows desktop printing component</li>
+      <li>Configurable pricing logic for B&amp;W / color, paper size and single / double-side printing</li>
+      <li>Inventory and purchase tracking with monthly Excel reporting via OpenPyXL</li>
+      <li>Order tracking from upload through to completed print job</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 09 CURRENT STATUS -->
+<section class="cs-block" id="status">
+  <div class="container">
+    <div class="cs-block-head"><span class="cs-block-num">09</span><h2>Current Status</h2></div>
+    <div class="reveal">
+      <span class="status-chip"><span class="pulse-dot" style="position:static;width:7px;height:7px;border-radius:50%;background:var(--secondary);"></span>Client Testing &amp; Approval</span>
+      <p style="margin-top:18px;max-width:600px;">SmartDesk ERP is designed to reduce manual handling and centralize printing operations. The system is currently being reviewed and tested by the client before final approval and public launch.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 10 FUTURE IMPROVEMENTS -->
+<section class="cs-block" id="future" style="border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="cs-block-head"><span class="cs-block-num">10</span><h2>Future Improvements</h2></div>
+    <ul class="future-list reveal">
+      <li>Client review, feedback and final approval</li>
+      <li>Production deployment for daily shop use</li>
+      <li>Ongoing maintenance and feature refinement based on real usage</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section">
+  <div class="container">
+    <div class="cta-section reveal">
+      <div class="cta-glow" aria-hidden="true"></div>
+      <h2>Have a Business Problem to Solve?</h2>
+      <p>Let's turn your requirement into a practical digital solution.</p>
+      <div class="cta-actions">
+        <a href="index.html#contact" class="btn btn-primary">Start a Project</a>
+        <a href="projects.html" class="btn btn-secondary">View All Projects</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><img src="assets/logo-mark.png" alt="SagaBuild logo" class="logo-mark">SagaBuild</a>
+        <p>"Build Smart. Build Digital." Websites, web applications and custom software for businesses.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navigation</h5>
+        <ul>
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="index.html#developer">Developer</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:sagabuildtech@gmail.com">sagabuildtech@gmail.com</a></li>
+          <li><a href="https://wa.me/919834497404" target="_blank" rel="noopener">+91 98344 97404</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 SagaBuild. All rights reserved.</span>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/sagabuild/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="https://github.com/sskadam1105-stack" target="_blank" rel="noopener" aria-label="GitHub"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18.91-.25 1.89-.38 2.86-.38.97 0 1.95.13 2.86.38 2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.73.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
